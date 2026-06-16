@@ -3,9 +3,95 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>garasi-zenkai | Premium Auto Service</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Garasi Zenkai | Bengkel Mobil Profesional & Service Mobil Terdekat</title>
+  <meta name="description" content="Garasi Zenkai adalah bengkel mobil profesional untuk service berkala, tune up mesin, service AC mobil, rem, kaki-kaki, spooring balancing, dan diagnosa kendaraan dengan teknisi berpengalaman." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Garasi Zenkai" />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="canonical" href="https://domainmu.com/" />
+
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Garasi Zenkai | Bengkel Mobil Profesional" />
+  <meta property="og:description" content="Service mobil, tune up, AC, rem, kaki-kaki, dan diagnosa kendaraan dengan teknisi berpengalaman." />
+  <meta property="og:url" content="https://domainmu.com/" />
+  <meta property="og:site_name" content="Garasi Zenkai" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1400&auto=format&fit=crop" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Garasi Zenkai | Bengkel Mobil Profesional" />
+  <meta name="twitter:description" content="Layanan service mobil lengkap dengan teknisi berpengalaman dan pengerjaan transparan." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1400&auto=format&fit=crop" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Garasi Zenkai",
+    "url": "https://domainmu.com/",
+    "image": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1400&auto=format&fit=crop",
+    "description": "Bengkel mobil profesional untuk service berkala, tune up mesin, service AC mobil, rem, kaki-kaki, spooring balancing, dan diagnosa kendaraan.",
+    "priceRange": "Rp350.000 - Rp1.200.000",
+    "telephone": "+62XXXXXXXXXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alamat bengkel Garasi Zenkai",
+      "addressLocality": "Kota Kamu",
+      "addressRegion": "Provinsi Kamu",
+      "postalCode": "00000",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/username"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Apa saja layanan Garasi Zenkai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Garasi Zenkai menyediakan service berkala, tune up mesin, service AC mobil, rem, kaki-kaki, spooring balancing, dan diagnosa kendaraan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Berapa biaya service mobil di Garasi Zenkai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Biaya service mobil mulai dari Rp350.000 dan dapat berubah sesuai tipe kendaraan, kondisi mobil, serta pekerjaan yang dibutuhkan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apakah bisa booking service lewat WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ya, pelanggan dapat melakukan booking service lewat WhatsApp untuk konsultasi awal dan penjadwalan pengecekan kendaraan."
+        }
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -20,583 +106,134 @@
       --radius: 24px;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Inter", sans-serif;
-      background: var(--dark);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    .container {
-      width: min(1180px, 92%);
-      margin: auto;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Inter", sans-serif; background: var(--dark); color: var(--text); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1180px, 92%); margin: auto; }
 
     header {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      z-index: 50;
-      background: rgba(11,15,20,.78);
-      backdrop-filter: blur(18px);
+      position: fixed; top: 0; width: 100%; z-index: 50;
+      background: rgba(11,15,20,.78); backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--line);
     }
 
-    .nav {
-      height: 82px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .logo {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -1px;
-    }
-
-    .logo span {
-      color: var(--accent);
-    }
-
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    .nav-menu a:hover {
-      color: var(--text);
-    }
+    .nav { height: 82px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 24px; font-weight: 800; letter-spacing: -1px; }
+    .logo span { color: var(--accent); }
+    .nav-menu { display: flex; align-items: center; gap: 30px; color: var(--muted); font-size: 14px; font-weight: 500; }
+    .nav-menu a:hover { color: var(--text); }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 999px;
-      padding: 14px 22px;
-      font-weight: 700;
-      font-size: 14px;
-      background: var(--accent);
-      color: #111;
-      transition: .25s;
-      border: none;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 999px; padding: 14px 22px; font-weight: 700; font-size: 14px;
+      background: var(--accent); color: #111; transition: .25s; border: none; cursor: pointer;
     }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 40px rgba(245,184,65,.25);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--line);
-    }
-
-    .btn-outline:hover {
-      background: #fff;
-      color: #111;
-      box-shadow: none;
-    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(245,184,65,.25); }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--line); }
+    .btn-outline:hover { background: #fff; color: #111; box-shadow: none; }
 
     .hero {
       padding: 160px 0 90px;
-      background:
-        radial-gradient(circle at 78% 20%, rgba(245,184,65,.22), transparent 28%),
-        linear-gradient(180deg, #111822 0%, #0b0f14 80%);
+      background: radial-gradient(circle at 78% 20%, rgba(245,184,65,.22), transparent 28%), linear-gradient(180deg, #111822 0%, #0b0f14 80%);
     }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: center; }
+    .eyebrow { display: inline-flex; gap: 10px; align-items: center; color: var(--accent); font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 22px; }
+    .eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--accent); }
+    .hero h1 { font-size: clamp(46px, 7vw, 82px); line-height: .95; letter-spacing: -4px; margin-bottom: 28px; }
+    .hero h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 18px; max-width: 590px; margin-bottom: 34px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 70px;
-      align-items: center;
-    }
+    .hero-card { position: relative; border-radius: 36px; overflow: hidden; background: var(--card); border: 1px solid var(--line); min-height: 560px; box-shadow: 0 30px 90px rgba(0,0,0,.35); }
+    .hero-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(0,0,0,.78)), url("https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1400&auto=format&fit=crop"); background-size: cover; background-position: center; }
+    .floating-info { position: absolute; left: 24px; right: 24px; bottom: 24px; padding: 24px; border-radius: 24px; background: rgba(12,16,22,.82); backdrop-filter: blur(16px); border: 1px solid var(--line); }
+    .floating-info h3 { font-size: 22px; margin-bottom: 8px; }
+    .floating-info p { color: var(--muted); font-size: 14px; margin: 0; }
 
-    .eyebrow {
-      display: inline-flex;
-      gap: 10px;
-      align-items: center;
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      margin-bottom: 22px;
-    }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+    .stat { padding: 22px; background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 22px; }
+    .stat strong { display: block; font-size: 30px; color: var(--accent); margin-bottom: 4px; }
+    .stat span { color: var(--muted); font-size: 13px; }
 
-    .eyebrow::before {
-      content: "";
-      width: 34px;
-      height: 2px;
-      background: var(--accent);
-    }
+    section { padding: 95px 0; }
+    .section-head { display: flex; justify-content: space-between; gap: 30px; align-items: end; margin-bottom: 45px; }
+    .section-head h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1; letter-spacing: -2px; max-width: 650px; }
+    .section-head p { color: var(--muted); max-width: 430px; }
 
-    .hero h1 {
-      font-size: clamp(46px, 7vw, 82px);
-      line-height: .95;
-      letter-spacing: -4px;
-      margin-bottom: 28px;
-    }
+    .services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .service-card { padding: 28px; background: var(--dark-soft); border: 1px solid var(--line); border-radius: var(--radius); transition: .25s; }
+    .service-card:hover { transform: translateY(-6px); background: #18212d; }
+    .icon { width: 54px; height: 54px; border-radius: 16px; background: rgba(245,184,65,.12); color: var(--accent); display: grid; place-items: center; font-size: 25px; margin-bottom: 24px; }
+    .service-card h3 { font-size: 20px; margin-bottom: 12px; }
+    .service-card p { color: var(--muted); font-size: 14px; }
 
-    .hero h1 span {
-      color: var(--accent);
-    }
+    .about { background: #0f151d; }
+    .about-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 64px; align-items: center; }
+    .about-image { border-radius: 34px; overflow: hidden; min-height: 520px; background: url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1300&auto=format&fit=crop"); background-size: cover; background-position: center; border: 1px solid var(--line); }
+    .about-content h2 { font-size: clamp(36px, 5vw, 58px); line-height: 1; letter-spacing: -2px; margin-bottom: 24px; }
+    .about-content p { color: var(--muted); margin-bottom: 26px; font-size: 16px; }
+    .check-list { display: grid; gap: 14px; margin-bottom: 32px; }
+    .check { display: flex; align-items: center; gap: 12px; color: #dce4ec; font-weight: 600; }
+    .check span { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #111; font-size: 14px; }
 
-    .hero p {
-      color: var(--muted);
-      font-size: 18px;
-      max-width: 590px;
-      margin-bottom: 34px;
-    }
+    .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .price-card { padding: 34px; border-radius: 28px; border: 1px solid var(--line); background: var(--dark-soft); position: relative; overflow: hidden; }
+    .price-card.featured { background: linear-gradient(160deg, #202a38, #131922); border-color: rgba(245,184,65,.45); }
+    .badge { position: absolute; top: 24px; right: 24px; background: var(--accent); color: #111; padding: 7px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; }
+    .price-card h3 { font-size: 24px; margin-bottom: 8px; }
+    .price-card p { color: var(--muted); font-size: 14px; margin-bottom: 26px; }
+    .price { font-size: 38px; font-weight: 800; margin-bottom: 24px; }
+    .price small { font-size: 14px; color: var(--muted); font-weight: 500; }
+    .price-card ul { list-style: none; display: grid; gap: 12px; color: #d8e0e8; margin-bottom: 30px; font-size: 14px; }
+    .price-card li::before { content: "✓"; color: var(--accent); font-weight: 800; margin-right: 10px; }
 
-    .hero-actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
+    .workshop { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .workshop-card { min-height: 380px; border-radius: 32px; overflow: hidden; position: relative; border: 1px solid var(--line); }
+    .workshop-card:nth-child(1) { background: url("https://images.unsplash.com/photo-1607860108855-64acf2078ed9?q=80&w=1200&auto=format&fit=crop") center/cover; }
+    .workshop-card:nth-child(2) { background: url("https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?q=80&w=1200&auto=format&fit=crop") center/cover; }
+    .workshop-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent, rgba(0,0,0,.78)); }
+    .workshop-card div { position: absolute; z-index: 2; bottom: 28px; left: 28px; right: 28px; }
+    .workshop-card h3 { font-size: 28px; margin-bottom: 8px; }
+    .workshop-card p { color: #c7d0da; }
 
-    .hero-card {
-      position: relative;
-      border-radius: 36px;
-      overflow: hidden;
-      background: var(--card);
-      border: 1px solid var(--line);
-      min-height: 560px;
-      box-shadow: 0 30px 90px rgba(0,0,0,.35);
-    }
+    .seo-content { background: #0f151d; }
+    .content-box { max-width: 920px; }
+    .content-box h2 { font-size: clamp(34px, 5vw, 54px); line-height: 1.05; letter-spacing: -2px; margin-bottom: 22px; }
+    .content-box h3 { font-size: 26px; margin: 34px 0 12px; }
+    .content-box p { color: var(--muted); margin-bottom: 18px; }
+    .content-box ul { padding-left: 22px; color: #d8e0e8; display: grid; gap: 10px; }
 
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(180deg, transparent 35%, rgba(0,0,0,.78)),
-        url("https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=1400&auto=format&fit=crop");
-      background-size: cover;
-      background-position: center;
-    }
+    .faq-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .faq-card { padding: 26px; background: var(--dark-soft); border: 1px solid var(--line); border-radius: var(--radius); }
+    .faq-card h3 { font-size: 18px; margin-bottom: 12px; }
+    .faq-card p { color: var(--muted); font-size: 14px; }
 
-    .floating-info {
-      position: absolute;
-      left: 24px;
-      right: 24px;
-      bottom: 24px;
-      padding: 24px;
-      border-radius: 24px;
-      background: rgba(12,16,22,.82);
-      backdrop-filter: blur(16px);
-      border: 1px solid var(--line);
-    }
+    .cta { padding: 80px; border-radius: 38px; background: radial-gradient(circle at right, rgba(255,107,53,.3), transparent 32%), linear-gradient(135deg, #f5b841, #ff7a35); color: #111; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+    .cta h2 { font-size: clamp(34px, 5vw, 58px); line-height: 1; letter-spacing: -2px; max-width: 680px; }
+    .cta p { margin-top: 14px; max-width: 560px; color: rgba(0,0,0,.68); font-weight: 600; }
+    .cta .btn { background: #111; color: #fff; white-space: nowrap; }
 
-    .floating-info h3 {
-      font-size: 22px;
-      margin-bottom: 8px;
-    }
-
-    .floating-info p {
-      color: var(--muted);
-      font-size: 14px;
-      margin: 0;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 48px;
-    }
-
-    .stat {
-      padding: 22px;
-      background: rgba(255,255,255,.04);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 30px;
-      color: var(--accent);
-      margin-bottom: 4px;
-    }
-
-    .stat span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    section {
-      padding: 95px 0;
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      gap: 30px;
-      align-items: end;
-      margin-bottom: 45px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(34px, 5vw, 56px);
-      line-height: 1;
-      letter-spacing: -2px;
-      max-width: 650px;
-    }
-
-    .section-head p {
-      color: var(--muted);
-      max-width: 430px;
-    }
-
-    .services {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .service-card {
-      padding: 28px;
-      background: var(--dark-soft);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      transition: .25s;
-    }
-
-    .service-card:hover {
-      transform: translateY(-6px);
-      background: #18212d;
-    }
-
-    .icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 16px;
-      background: rgba(245,184,65,.12);
-      color: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: 25px;
-      margin-bottom: 24px;
-    }
-
-    .service-card h3 {
-      font-size: 20px;
-      margin-bottom: 12px;
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .about {
-      background: #0f151d;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: .95fr 1.05fr;
-      gap: 64px;
-      align-items: center;
-    }
-
-    .about-image {
-      border-radius: 34px;
-      overflow: hidden;
-      min-height: 520px;
-      background: url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1300&auto=format&fit=crop");
-      background-size: cover;
-      background-position: center;
-      border: 1px solid var(--line);
-    }
-
-    .about-content h2 {
-      font-size: clamp(36px, 5vw, 58px);
-      line-height: 1;
-      letter-spacing: -2px;
-      margin-bottom: 24px;
-    }
-
-    .about-content p {
-      color: var(--muted);
-      margin-bottom: 26px;
-      font-size: 16px;
-    }
-
-    .check-list {
-      display: grid;
-      gap: 14px;
-      margin-bottom: 32px;
-    }
-
-    .check {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: #dce4ec;
-      font-weight: 600;
-    }
-
-    .check span {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: var(--accent);
-      color: #111;
-      font-size: 14px;
-    }
-
-    .pricing {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .price-card {
-      padding: 34px;
-      border-radius: 28px;
-      border: 1px solid var(--line);
-      background: var(--dark-soft);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .price-card.featured {
-      background: linear-gradient(160deg, #202a38, #131922);
-      border-color: rgba(245,184,65,.45);
-    }
-
-    .badge {
-      position: absolute;
-      top: 24px;
-      right: 24px;
-      background: var(--accent);
-      color: #111;
-      padding: 7px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .price-card h3 {
-      font-size: 24px;
-      margin-bottom: 8px;
-    }
-
-    .price-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 26px;
-    }
-
-    .price {
-      font-size: 38px;
-      font-weight: 800;
-      margin-bottom: 24px;
-    }
-
-    .price small {
-      font-size: 14px;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .price-card ul {
-      list-style: none;
-      display: grid;
-      gap: 12px;
-      color: #d8e0e8;
-      margin-bottom: 30px;
-      font-size: 14px;
-    }
-
-    .price-card li::before {
-      content: "✓";
-      color: var(--accent);
-      font-weight: 800;
-      margin-right: 10px;
-    }
-
-    .workshop {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-    }
-
-    .workshop-card {
-      min-height: 380px;
-      border-radius: 32px;
-      overflow: hidden;
-      position: relative;
-      border: 1px solid var(--line);
-    }
-
-    .workshop-card:nth-child(1) {
-      background: url("https://images.unsplash.com/photo-1607860108855-64acf2078ed9?q=80&w=1200&auto=format&fit=crop") center/cover;
-    }
-
-    .workshop-card:nth-child(2) {
-      background: url("https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?q=80&w=1200&auto=format&fit=crop") center/cover;
-    }
-
-    .workshop-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, transparent, rgba(0,0,0,.78));
-    }
-
-    .workshop-card div {
-      position: absolute;
-      z-index: 2;
-      bottom: 28px;
-      left: 28px;
-      right: 28px;
-    }
-
-    .workshop-card h3 {
-      font-size: 28px;
-      margin-bottom: 8px;
-    }
-
-    .workshop-card p {
-      color: #c7d0da;
-    }
-
-    .cta {
-      padding: 80px;
-      border-radius: 38px;
-      background:
-        radial-gradient(circle at right, rgba(255,107,53,.3), transparent 32%),
-        linear-gradient(135deg, #f5b841, #ff7a35);
-      color: #111;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 30px;
-    }
-
-    .cta h2 {
-      font-size: clamp(34px, 5vw, 58px);
-      line-height: 1;
-      letter-spacing: -2px;
-      max-width: 680px;
-    }
-
-    .cta p {
-      margin-top: 14px;
-      max-width: 560px;
-      color: rgba(0,0,0,.68);
-      font-weight: 600;
-    }
-
-    .cta .btn {
-      background: #111;
-      color: #fff;
-      white-space: nowrap;
-    }
-
-    footer {
-      padding: 50px 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-    }
-
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      gap: 30px;
-      flex-wrap: wrap;
-    }
-
-    .footer-brand {
-      color: var(--text);
-      font-size: 22px;
-      font-weight: 800;
-    }
-
-    .footer-brand span {
-      color: var(--accent);
-    }
+    footer { padding: 50px 0; border-top: 1px solid var(--line); color: var(--muted); }
+    .footer-grid { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+    .footer-brand { color: var(--text); font-size: 22px; font-weight: 800; }
+    .footer-brand span { color: var(--accent); }
 
     @media (max-width: 980px) {
-      .hero-grid,
-      .about-grid,
-      .workshop {
-        grid-template-columns: 1fr;
-      }
-
-      .services,
-      .pricing {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .section-head,
-      .cta {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .cta {
-        padding: 44px;
-      }
-
-      .nav-menu {
-        display: none;
-      }
+      .hero-grid, .about-grid, .workshop { grid-template-columns: 1fr; }
+      .services, .pricing, .faq-grid { grid-template-columns: repeat(2, 1fr); }
+      .section-head, .cta { flex-direction: column; align-items: flex-start; }
+      .cta { padding: 44px; }
+      .nav-menu { display: none; }
     }
 
     @media (max-width: 640px) {
-      .hero {
-        padding-top: 125px;
-      }
-
-      .hero-card {
-        min-height: 430px;
-      }
-
-      .stats,
-      .services,
-      .pricing {
-        grid-template-columns: 1fr;
-      }
-
-      .hero h1 {
-        letter-spacing: -2px;
-      }
-
-      .cta {
-        padding: 32px;
-      }
+      .hero { padding-top: 125px; }
+      .hero-card { min-height: 430px; }
+      .stats, .services, .pricing, .faq-grid { grid-template-columns: 1fr; }
+      .hero h1 { letter-spacing: -2px; }
+      .cta { padding: 32px; }
     }
   </style>
 </head>
@@ -604,12 +241,13 @@
 
   <header>
     <div class="container nav">
-      <a href="#" class="logo">garasi<span>-zenkai</span></a>
+      <a href="/" class="logo" aria-label="Garasi Zenkai">garasi<span>-zenkai</span></a>
 
-      <nav class="nav-menu">
+      <nav class="nav-menu" aria-label="Navigasi utama">
         <a href="#layanan">Layanan</a>
         <a href="#tentang">Tentang</a>
         <a href="#paket">Paket</a>
+        <a href="#faq">FAQ</a>
         <a href="#kontak">Kontak</a>
       </nav>
 
@@ -622,10 +260,10 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">Premium Auto Workshop</div>
-          <h1>Rawat mobilmu dengan standar <span>bengkel profesional.</span></h1>
+          <h1>Bengkel mobil profesional untuk service <span>cepat dan presisi.</span></h1>
           <p>
-            garasi-zenkai menghadirkan service mobil modern, transparan, dan presisi.
-            Dari perawatan berkala, tune up, rem, AC, hingga diagnosa mesin.
+            Garasi Zenkai melayani service mobil berkala, tune up mesin, service AC mobil,
+            rem, kaki-kaki, spooring balancing, dan diagnosa kendaraan dengan proses kerja transparan.
           </p>
 
           <div class="hero-actions">
@@ -634,22 +272,13 @@
           </div>
 
           <div class="stats">
-            <div class="stat">
-              <strong>8+</strong>
-              <span>Tahun pengalaman</span>
-            </div>
-            <div class="stat">
-              <strong>4.9</strong>
-              <span>Rating pelanggan</span>
-            </div>
-            <div class="stat">
-              <strong>3K+</strong>
-              <span>Mobil ditangani</span>
-            </div>
+            <div class="stat"><strong>8+</strong><span>Tahun pengalaman</span></div>
+            <div class="stat"><strong>4.9</strong><span>Rating pelanggan</span></div>
+            <div class="stat"><strong>3K+</strong><span>Mobil ditangani</span></div>
           </div>
         </div>
 
-        <div class="hero-card">
+        <div class="hero-card" aria-label="Ilustrasi bengkel mobil profesional">
           <div class="floating-info">
             <h3>Diagnosa cepat & akurat</h3>
             <p>Pemeriksaan menyeluruh menggunakan teknisi berpengalaman dan tools modern.</p>
@@ -661,47 +290,28 @@
     <section id="layanan">
       <div class="container">
         <div class="section-head">
-          <h2>Layanan yang dibuat untuk performa harian.</h2>
+          <h2>Layanan bengkel mobil untuk performa harian.</h2>
           <p>Kami fokus pada hasil kerja rapi, komunikasi jelas, dan estimasi biaya yang transparan sejak awal.</p>
         </div>
 
         <div class="services">
-          <div class="service-card">
-            <div class="icon">⚙️</div>
-            <h3>Service Berkala</h3>
-            <p>Ganti oli, filter, pengecekan fluida, kaki-kaki, dan inspeksi umum kendaraan.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="icon">🔧</div>
-            <h3>Tune Up Mesin</h3>
-            <p>Optimasi performa mesin agar tarikan lebih responsif dan konsumsi BBM lebih efisien.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="icon">❄️</div>
-            <h3>Service AC</h3>
-            <p>Cuci evaporator, isi freon, cek kompresor, dan perbaikan sistem pendingin kabin.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="icon">🛞</div>
-            <h3>Rem & Kaki-kaki</h3>
-            <p>Pengecekan kampas rem, shockbreaker, bearing, bushing, balancing, dan spooring.</p>
-          </div>
+          <article class="service-card"><div class="icon">⚙️</div><h3>Service Berkala</h3><p>Ganti oli, filter, pengecekan fluida, kaki-kaki, dan inspeksi umum kendaraan.</p></article>
+          <article class="service-card"><div class="icon">🔧</div><h3>Tune Up Mesin</h3><p>Optimasi performa mesin agar tarikan lebih responsif dan konsumsi BBM lebih efisien.</p></article>
+          <article class="service-card"><div class="icon">❄️</div><h3>Service AC Mobil</h3><p>Cuci evaporator, isi freon, cek kompresor, dan perbaikan sistem pendingin kabin.</p></article>
+          <article class="service-card"><div class="icon">🛞</div><h3>Rem & Kaki-kaki</h3><p>Pengecekan kampas rem, shockbreaker, bearing, bushing, balancing, dan spooring.</p></article>
         </div>
       </div>
     </section>
 
     <section class="about" id="tentang">
       <div class="container about-grid">
-        <div class="about-image"></div>
+        <div class="about-image" aria-label="Area kerja bengkel Garasi Zenkai"></div>
 
         <div class="about-content">
           <div class="eyebrow">Tentang Kami</div>
-          <h2>Bengkel modern dengan rasa detail yang serius.</h2>
+          <h2>Bengkel modern dengan standar pengerjaan detail.</h2>
           <p>
-            garasi-zenkai dibangun untuk pemilik mobil yang ingin perawatan tanpa drama.
+            Garasi Zenkai dibangun untuk pemilik mobil yang ingin perawatan tanpa drama.
             Setiap pekerjaan dicek, dijelaskan, dan dikerjakan dengan standar rapi.
           </p>
 
@@ -725,63 +335,77 @@
         </div>
 
         <div class="pricing">
-          <div class="price-card">
-            <h3>Basic Care</h3>
-            <p>Untuk perawatan ringan dan pengecekan rutin.</p>
+          <article class="price-card">
+            <h3>Basic Care</h3><p>Untuk perawatan ringan dan pengecekan rutin.</p>
             <div class="price">Rp350K <small>/ mulai</small></div>
-            <ul>
-              <li>Ganti oli mesin</li>
-              <li>Cek filter udara</li>
-              <li>Cek rem</li>
-              <li>Cek tekanan ban</li>
-            </ul>
+            <ul><li>Ganti oli mesin</li><li>Cek filter udara</li><li>Cek rem</li><li>Cek tekanan ban</li></ul>
             <a href="#kontak" class="btn btn-outline">Pilih Paket</a>
-          </div>
+          </article>
 
-          <div class="price-card featured">
+          <article class="price-card featured">
             <div class="badge">Favorit</div>
-            <h3>Complete Tune</h3>
-            <p>Untuk performa mesin dan pengecekan menyeluruh.</p>
+            <h3>Complete Tune</h3><p>Untuk performa mesin dan pengecekan menyeluruh.</p>
             <div class="price">Rp750K <small>/ mulai</small></div>
-            <ul>
-              <li>Tune up mesin</li>
-              <li>Scan diagnosa</li>
-              <li>Cek kelistrikan</li>
-              <li>Cek kaki-kaki</li>
-            </ul>
+            <ul><li>Tune up mesin</li><li>Scan diagnosa</li><li>Cek kelistrikan</li><li>Cek kaki-kaki</li></ul>
             <a href="#kontak" class="btn">Pilih Paket</a>
-          </div>
+          </article>
 
-          <div class="price-card">
-            <h3>Premium Check</h3>
-            <p>Untuk inspeksi detail sebelum perjalanan jauh.</p>
+          <article class="price-card">
+            <h3>Premium Check</h3><p>Untuk inspeksi detail sebelum perjalanan jauh.</p>
             <div class="price">Rp1.2JT <small>/ mulai</small></div>
-            <ul>
-              <li>Full inspection</li>
-              <li>Service AC ringan</li>
-              <li>Cek cooling system</li>
-              <li>Road test</li>
-            </ul>
+            <ul><li>Full inspection</li><li>Service AC ringan</li><li>Cek cooling system</li><li>Road test</li></ul>
             <a href="#kontak" class="btn btn-outline">Pilih Paket</a>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section>
       <div class="container workshop">
-        <div class="workshop-card">
-          <div>
-            <h3>Tools modern</h3>
-            <p>Peralatan kerja lengkap untuk diagnosa dan perbaikan yang lebih presisi.</p>
-          </div>
-        </div>
+        <article class="workshop-card"><div><h3>Tools modern</h3><p>Peralatan kerja lengkap untuk diagnosa dan perbaikan yang lebih presisi.</p></div></article>
+        <article class="workshop-card"><div><h3>Teknisi detail</h3><p>Setiap mobil dicek dengan prosedur rapi sebelum diserahkan kembali.</p></div></article>
+      </div>
+    </section>
 
-        <div class="workshop-card">
-          <div>
-            <h3>Teknisi detail</h3>
-            <p>Setiap mobil dicek dengan prosedur rapi sebelum diserahkan kembali.</p>
-          </div>
+    <section class="seo-content" id="bengkel-mobil">
+      <div class="container content-box">
+        <h2>Bengkel Mobil Profesional untuk Perawatan Kendaraan Harian</h2>
+        <p>
+          Garasi Zenkai adalah bengkel mobil profesional yang membantu pemilik kendaraan menjaga performa mobil tetap stabil,
+          nyaman, dan aman digunakan setiap hari. Layanan kami mencakup service berkala, tune up mesin, service AC mobil,
+          pemeriksaan rem, pengecekan kaki-kaki, spooring balancing, hingga diagnosa mesin menggunakan peralatan modern.
+        </p>
+        <p>
+          Setiap kendaraan memiliki kebutuhan berbeda. Karena itu, proses pemeriksaan dilakukan secara bertahap agar teknisi dapat
+          memberikan rekomendasi pekerjaan yang tepat. Pelanggan juga mendapatkan estimasi biaya sebelum pengerjaan dimulai,
+          sehingga proses service menjadi lebih jelas dan transparan.
+        </p>
+        <h3>Kenapa Memilih Garasi Zenkai?</h3>
+        <p>
+          Kami mengutamakan ketelitian, komunikasi yang mudah dipahami, serta hasil kerja yang rapi. Garasi Zenkai cocok untuk
+          pemilik mobil yang membutuhkan bengkel terpercaya untuk perawatan rutin, pemeriksaan sebelum perjalanan jauh,
+          ataupun perbaikan masalah kendaraan yang mulai terasa tidak normal.
+        </p>
+        <ul>
+          <li>Service mobil berkala dengan pengecekan menyeluruh.</li>
+          <li>Tune up mesin untuk menjaga performa dan efisiensi bahan bakar.</li>
+          <li>Service AC mobil untuk kabin yang tetap dingin dan nyaman.</li>
+          <li>Pemeriksaan rem, kaki-kaki, dan sistem pendingin kendaraan.</li>
+          <li>Booking service mudah melalui WhatsApp.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pertanyaan umum tentang service mobil.</h2>
+          <p>Informasi singkat untuk membantu pelanggan sebelum melakukan booking service.</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-card"><h3>Apa saja layanan Garasi Zenkai?</h3><p>Kami melayani service berkala, tune up mesin, service AC, rem, kaki-kaki, spooring balancing, dan diagnosa kendaraan.</p></article>
+          <article class="faq-card"><h3>Berapa biaya service mobil?</h3><p>Biaya mulai dari Rp350.000 dan dapat berubah sesuai tipe kendaraan, kondisi mobil, serta jenis pekerjaan.</p></article>
+          <article class="faq-card"><h3>Apakah bisa booking lewat WhatsApp?</h3><p>Bisa. Pelanggan dapat melakukan konsultasi awal dan booking jadwal service melalui tombol WhatsApp.</p></article>
         </div>
       </div>
     </section>
@@ -791,14 +415,9 @@
         <div class="cta">
           <div>
             <h2>Mobil terasa kurang enak? Jadwalkan pengecekan hari ini.</h2>
-            <p>
-              Konsultasikan keluhan mobilmu. Tim garasi-zenkai akan bantu cek kebutuhan service yang paling tepat.
-            </p>
+            <p>Konsultasikan keluhan mobilmu. Tim Garasi Zenkai akan bantu cek kebutuhan service yang paling tepat.</p>
           </div>
-
-          <a class="btn" href="" target="_blank">
-            Chat WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/62XXXXXXXXXXX" target="_blank" rel="noopener">Chat WhatsApp</a>
         </div>
       </div>
     </section>
@@ -810,15 +429,13 @@
         <div class="footer-brand">garasi<span>-zenkai</span></div>
         <p>Premium auto service untuk mobil harianmu.</p>
       </div>
-
       <div>
-        <p></p>
+        <p>Alamat: Alamat bengkel Garasi Zenkai</p>
         <p>Senin - Sabtu, 08.00 - 20.00</p>
       </div>
-
       <div>
-        <p>Instagram: </p>
-        <p>WhatsApp: </p>
+        <p>Instagram: @username</p>
+        <p>WhatsApp: +62XXXXXXXXXXX</p>
       </div>
     </div>
   </footer>
